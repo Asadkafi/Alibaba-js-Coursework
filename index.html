@@ -1,0 +1,390 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Document</title>
+      <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+      <link rel="stylesheet" href="font/css/all.css"> 
+      <link rel="stylesheet" href="external.css"> 
+      <link rel="stylesheet"href="font/css/all.css">
+      
+      <style>
+        
+      </style>
+
+  </head>
+  <body>
+      <!--star navbar  -->
+      <nav class="navbar navbar-expand-lg navbar-light ">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"><img src="img/ALibaba_logo.PNG" alt=""></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarScroll">
+            <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#about_us1999">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#product">Products</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#contuctus">Contuct US</a>
+              </li>
+             
+            <form class="d-flex col-4 ">
+              <input class="form-control   search   mt-3" type="search" placeholder="Search" aria-label="Search">
+              <button class=" btn-outline-success  search_ptn mt-3 col-4" type="submit">Search</button>
+            </form>
+          
+           
+
+             <!-- start counter strat -->
+       <div id="cart_counter">
+        <i class="fa-solid fa-cart-shopping mt-3 " ></i>
+        <span id="total_counter">0</span>
+      </div>
+       <!--end counter -->
+          </div>
+        </div>
+      </nav>
+      
+       <!-- end navbar -->
+       <!-- sart cart -->
+       <div class="cart">
+        <div class="cart_items">
+          
+          <!-- items were written as js -->
+
+
+
+
+          <!-- ...................... -->
+          <div class="chek_out"><h4>Total Amount: $</h4>
+           <h4  class="total_Amount"></h4>
+            <button class="btn btn_checkout">Done</button>
+
+          </div>
+        </div>
+       </div>
+       <!-- end cart -->
+       <!--start Animation Sliders -->
+       <div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="3" aria-label="Slide 4"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+      <img src="img/3.jpg " class="d-block w-100" alt="Waa Qalad">
+    </div>
+    <div class="carousel-item" data-bs-interval="10000">
+      <img src="img/2.jpg  " class="d-block w-100" alt="Waa Qalad">
+    </div>
+    <div class="carousel-item" data-bs-interval="10000">
+      <img src="img/1.jpg  " class="d-block w-100" alt="Waa Qalad">
+    </div>
+    <!-- <div class="carousel-item" id="image"data-bs-interval="10000">
+      <img src="img/product5.jpg  " class="d-block w-100" alt="Waa Qalad">
+    </div> -->
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon text-light" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next " type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+    <span class="carousel-control-next-icon text-light" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+        <!-- end Animation Sliders -->
+      
+      <!-- Start products -->
+    <div class="container-fluid mt-4  " id="product">
+          <div class="container-fluid mt-4">
+            <h3 class="text-center " style="width: 100%;color:white; background-color: #ff6a00; height: 80px; ">FASHION PRODUCTS</h3>
+          </div>
+
+          <!--  start first row-->
+          <div class="row row-cols-md-4 mt-3  products ">   
+            <div class="col-2">
+              
+              <div class="card">
+                     
+                      <div class="card-body product_element">
+                        <input type="hidden" name="" id="product_id" value="1">
+                        <img src="img/product1.jpg" class="card-img-top" alt="..." id="image">
+                        <h5 class="card-title  product_name">AEROREADY SHIRT</h5>
+                        <div class="txt">
+                          <h3 class="product_price">$65</h3>
+                        </div>
+                        <button class="btn btn-success ms-auto  btn_add_to_cart">Add To Cart </button>
+                      
+                      </div>
+               </div>
+
+            </div>
+            <!--  -->
+            <div class="col-2">
+              
+              <div class="card">
+                     
+                      <div class="card-body product_element">
+                        <input type="hidden" name="" id="product_id" value="2">
+                        <img src="img/product2.jpg" class="card-img-top" alt="..." id="image" >
+                        <h5 class="card-title  product_name">WIRELESS EARBUDS</h5>
+                        <div class="txt">
+                          <h3 class="product_price">$90</h3>
+                        </div>
+                        <button class="btn btn-success ms-auto  btn_add_to_cart">Add To Cart </button>
+                      
+                      </div>
+               </div>
+
+            </div>
+            <!--  -->
+            <div class="col-2">
+              
+              <div class="card">
+                     
+                      <div class="card-body product_element">
+                        <input type="hidden" name="" id="product_id" value="3">
+                        <img src="img/product3.jpg" class="card-img-top" alt="..." id="image" >
+                        <h5 class="card-title  product_name">HOODED PARKA</h5>
+                        <div class="txt">
+                          <h3 class="product_price">$120</h3>
+                        </div>
+                        <button class="btn btn-success ms-auto  btn_add_to_cart">Add To Cart </button>
+                      
+                      </div>
+               </div>
+
+            </div>
+            <!--  -->
+            <div class="col-2">
+              
+              <div class="card">
+                     
+                      <div class="card-body product_element">
+                        <input type="hidden" name="" id="product_id" value="4">
+                        <img src="img/product4.jpg" class="card-img-top" alt="..."  id="image">
+                        <h5 class="card-title  product_name">ADIDAS BOTTLE</h5>
+                        <div class="txt">
+                          <h3 class="product_price">$70</h3>
+                        </div>
+                        <button class="btn btn-success ms-auto  btn_add_to_cart">Add To Cart </button>
+                      
+                      </div>
+               </div>
+
+            </div>
+            <!--  -->
+            <div class="col-2">
+              
+              <div class="card">
+                     
+                      <div class="card-body product_element">
+                        <input type="hidden" name="" id="product_id" value="5">
+                        <img src="img/product5.jpg" class="card-img-top" alt="..."  id="image">
+                        <h5 class="card-title  product_name">METAL SUNCLASS</h5>
+                        <div class="txt">
+                          <h3 class="product_price">$100</h3>
+                        </div>
+                        <button class="btn btn-success ms-auto  btn_add_to_cart">Add To Cart </button>
+                      
+                      </div>
+               </div>
+
+            </div>
+            <!--  -->
+            <div class="col-2">
+              
+              <div class="card">
+                     
+                      <div class="card-body product_element">
+                        <input type="hidden" name="" id="product_id" value="6">
+                        <img src="img/product6.jpg" class="card-img-top" alt="..."  id="image">
+                        <h5 class="card-title  product_name">BACK HAT</h5>
+                        <div class="txt">
+                          <h3 class="product_price">$110</h3>
+                        </div>
+                        <button class="btn btn-success ms-auto  btn_add_to_cart">Add To Cart </button>
+                      
+                      </div>
+               </div>
+
+            </div>
+            <!--  -->
+            <div class="col-2">
+              
+              <div class="card">
+                     
+                      <div class="card-body product_element">
+                        <input type="hidden" name="" id="product_id" value="7">
+                        <img src="img/product7.jpg" class="card-img-top" alt="..."  id="image">
+                        <h5 class="card-title  product_name">BACKPACK</h5>
+                        <div class="txt">
+                          <h3 class="product_price">$70</h3>
+                        </div>
+                        <button class="btn btn-success ms-auto  btn_add_to_cart">Add To Cart </button>
+                      
+                      </div>
+               </div>
+
+            </div>
+            <!--  -->
+            <div class="col-2">
+              
+              <div class="card">
+                     
+                      <div class="card-body product_element">
+                        <input type="hidden" name="" id="product_id" value="8">
+                        <img src="img/product8.jpg" class="card-img-top" alt="..."  id="image">
+                        <h5 class="card-title  product_name">NIKE SHOUE</h5>
+                        <div class="txt">
+                          <h3 class="product_price">$50</h3>
+                        </div>
+                        <button class="btn btn-success ms-auto  btn_add_to_cart">Add To Cart </button>
+                      
+                      </div>
+               </div>
+
+            </div>
+
+            <!-- end first row -->
+          </div>   
+     </div>
+    </div>
+      <!-- End products -->
+
+      <!-- Start About Us -->
+      <div class="container-fluid " style="background-color: #FCFCFC;">
+        <div class="row  mt-3 " id="about_us1999">
+          <div class="col-8">
+            <h2 class="title">About Alibaba.com</h2>
+          <p class="cont">Launched in 1999, Alibaba.com is the leading platform for global wholesale trade. We serve millions of buyers and suppliers around the world.</p>
+
+          </div>
+          <div class="col-4 mt-3">
+            <img src="img/about_us.jpg" alt="">
+          </div>
+          <div class="col-4 ">
+            <img src="img/mission.jpg" alt="">
+          </div>
+
+          <div class="col-8 mt-2">
+            <h2 class="title">Our Mission</h2>
+            <p class="cont"> As part of the Alibaba Group, our mission is to make it easy to do business anywhere. <br><br> We do this by giving suppliers the tools necessary to reach a global audience for their products, and by helping buyers find products and suppliers quickly and efficiently.   </p>
+
+          </div>
+          <div class="col-8 mt-3">
+            <h2 class="title">One-Stop Sourcing</h2>
+            <p class="cont">Alibaba.com brings you hundreds of millions of products in over 40 different major categories, including consumer electronics, machinery and apparel.<br><br> Buyers for these products are located in 190+ countries and regions, and exchange hundreds of thousands of messages with suppliers on the platform each day.</p>
+
+          </div>
+          <div class="col-4 mt-3 ">
+            <img src="img/one_Stop.jpg" alt="">
+          </div>
+
+
+          <div class="col-4 mt-4 ">
+            <img src="img/Anywhere_anytime.jpg" alt="">
+          </div>
+
+          <div class="col-8 mt-4">
+            <h2 class="title">Anytime, Anywhere</h2>
+            <p class="cont"> As a platform, we continue to develop services to help businesses do more and discover new opportunities. <br><br> Whether it’s sourcing from your mobile phone or contacting suppliers in their local language, turn to Alibaba.com for all your global business needs.                        </p>
+
+          </div>
+
+
+         
+
+
+        </div>
+
+       
+
+      
+      </div>
+      
+      <!-- end About Us -->
+
+      <!-- start contuct us -->
+      <div class="row"  id="contuctus">
+        <div class="col-12 mt-3">
+          <h2>Contact Us</h2>
+          <hr>
+        </div>
+        <div class="col-4 mt-3" >
+          <i class="fa-solid fa-location-dot"></i>
+          <h5>Main Office</h5>
+          <p>
+            Alibaba Office1, Maka Almukarama, Mogadishu
+          </p>
+          <p>
+            Alibaba Office2, Bakaaro, Mogadishu
+          </p>
+          <p>
+            Alibaba Office3, Kaxda, Mogadishu
+          </p>
+          <p>
+            Alibaba Office4, Sobe, Mogadishu
+          </p>
+        </div>
+        <div class="col-4 mt-3">
+          <i class="fa-solid fa-phone"></i>
+          <h5>Call</h5>
+          <p>
+           +252618993248
+          </p>
+          <p>
+            +252618317080
+           </p>
+          <p>
+            +252618993248
+           </p>
+           <p>
+            +252618993248
+           </p>
+        </div>
+  
+        <div class="col-4 mt-3" >
+          <i class="fa-solid fa-envelope"></i>
+          <h5>Email us</h5>
+          <p>
+            KoboYolo@gmail.com<br>
+          </p>
+          <p>
+            abdirizaqxiinq@gmail.com<br>
+          </p>
+          <p>
+            hasankafi@gmail.com<br>
+          </p>
+          <p>
+            maria56@gmail.com<br>
+          </p>
+        </div>
+  
+  
+        
+
+      </div>
+      <!-- end contuct us -->
+      
+
+      
+  </body>
+  <script src="index.js"></script>
+  <script src="bootstrap/js/bootstrap.min.js"></script>
+</html>
